@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nature"
+  short_description: "Nature writing and field observations."
+  default_prompt: "Use $nature to help with a nature-focused task."
